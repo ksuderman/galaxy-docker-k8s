@@ -1,2 +1,3 @@
 - src: https://github.com/galaxyproject/ansible-galaxy.git
   name: galaxy
+  version: 0.12.1
